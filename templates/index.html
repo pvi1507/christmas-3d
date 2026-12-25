@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merry Christmas</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<canvas id="scene"></canvas>
+<header><h1>MERRY CHRISTMAS</h1><p>Chúc cậu một mùa Giáng sinh an lành</p></header>
+<button id="replay" type="button">↻ Xem lại</button>
+<div id="error" hidden>Không tải được hiệu ứng 3D. Hãy kiểm tra kết nối mạng và WebGL.</div>
+<script type="module" src="{{ url_for('static', filename='tree.js') }}"></script>
+</body>
+</html>
